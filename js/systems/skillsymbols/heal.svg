@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.945 389.945">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f8aa33;
+        stroke: #fff;
+        stroke-width: 1.892px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #ef7daf;
+        stroke-width: 9.46px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+        font-family: ArialNarrow-Bold, 'Arial Narrow';
+        font-size: 79.403px;
+        font-weight: 700;
+      }
+
+      .cls-4 {
+        fill: url(#Unbenannter_Verlauf_1037);
+      }
+    </style>
+    <radialGradient id="Unbenannter_Verlauf_1037" data-name="Unbenannter Verlauf 1037" cx="195.941" cy="175.455" fx="195.941" fy="175.455" r="171.075" gradientTransform="translate(.747 .39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8aa33" stop-opacity=".6"/>
+      <stop offset=".236" stop-color="#f8aa33" stop-opacity=".4"/>
+      <stop offset=".475" stop-color="#f8aa33" stop-opacity=".228"/>
+      <stop offset=".69" stop-color="#f8aa33" stop-opacity=".103"/>
+      <stop offset=".873" stop-color="#f8aa33" stop-opacity=".027"/>
+      <stop offset="1" stop-color="#f8aa33" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <text class="cls-3" transform="translate(176.576 347.571) scale(1.147 1)"><tspan x="0" y="0">H</tspan></text>
+  <ellipse class="cls-4" cx="195.965" cy="175.205" rx="170.444" ry="170.451"/>
+  <g>
+    <polygon class="cls-1" points="243.452 150.326 243.452 200.085 201.924 200.085 201.924 241.614 152.164 241.614 152.164 200.085 110.64 200.085 110.64 150.326 152.164 150.326 152.164 108.797 201.924 108.797 201.924 150.326 243.452 150.326"/>
+    <polygon class="cls-1" points="275.093 101.008 275.093 116.586 262.091 116.586 262.091 129.588 246.513 129.588 246.513 116.586 233.513 116.586 233.513 101.008 246.513 101.008 246.513 88.006 262.091 88.006 262.091 101.008 275.093 101.008"/>
+    <polygon class="cls-1" points="292.628 159.311 292.628 167.975 285.397 167.975 285.397 175.205 276.733 175.205 276.733 167.975 269.504 167.975 269.504 159.311 276.733 159.311 276.733 152.08 285.397 152.08 285.397 159.311 292.628 159.311"/>
+  </g>
+  <rect class="cls-2" x="4.746" y="4.755" width="380.436" height="380.45" rx="73.827" ry="73.827"/>
+</svg>

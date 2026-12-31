@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.896 389.91">
+  <defs>
+    <radialGradient id="Unbenannter_Verlauf" data-name="Unbenannter Verlauf" cx="194.969" cy="197.003" fx="194.969" fy="197.003" r="237.107" gradientTransform="translate(0 391.95) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8aa33" stop-opacity=".6"/>
+      <stop offset=".341" stop-color="#f8aa33" stop-opacity=".591"/>
+      <stop offset=".499" stop-color="#f8aa33" stop-opacity=".561"/>
+      <stop offset=".619" stop-color="#f8aa33" stop-opacity=".51"/>
+      <stop offset=".72" stop-color="#f8aa33" stop-opacity=".436"/>
+      <stop offset=".809" stop-color="#f8aa33" stop-opacity=".341"/>
+      <stop offset=".889" stop-color="#f8aa33" stop-opacity=".223"/>
+      <stop offset=".961" stop-color="#f8aa33" stop-opacity=".086"/>
+      <stop offset="1" stop-color="#f8aa33" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="Unbenannter_Verlauf_2" data-name="Unbenannter Verlauf 2" x1="-30.407" y1="1027.182" x2="256.135" y2="1027.182" gradientTransform="translate(-751.042 610.803) rotate(60) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8aa33" stop-opacity="0"/>
+      <stop offset=".039" stop-color="#f8aa33" stop-opacity=".049"/>
+      <stop offset=".191" stop-color="#f8aa33" stop-opacity=".216"/>
+      <stop offset=".346" stop-color="#f8aa33" stop-opacity=".355"/>
+      <stop offset=".503" stop-color="#f8aa33" stop-opacity=".463"/>
+      <stop offset=".662" stop-color="#f8aa33" stop-opacity=".539"/>
+      <stop offset=".826" stop-color="#f8aa33" stop-opacity=".585"/>
+      <stop offset="1" stop-color="#f8aa33" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <path d="M311.364,4.722H78.574C37.804,4.722,4.754,37.772,4.754,78.543v232.8c0,40.77,33.05,73.83,73.82,73.83h232.79c40.77,0,73.82-33.06,73.82-73.83V78.543c0-40.77-33.05-73.82-73.82-73.82h0ZM266.604,319.002c-68.52,39.55-156.13,16.08-195.68-52.44-39.56-68.51-16.08-156.12,52.43-195.68,68.51-39.55,156.12-16.08,195.68,52.44,39.55,68.51,16.08,156.12-52.43,195.68Z" style="fill: url(#Unbenannter_Verlauf);"/>
+  <rect x="4.73" y="4.73" width="380.436" height="380.45" rx="73.827" ry="73.827" style="fill: none; stroke: #ef7daf; stroke-miterlimit: 10; stroke-width: 9.46px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: url(#Unbenannter_Verlauf_2);"/>
+  <path d="M338.207,194.955c0,79.109-64.136,143.245-143.256,143.245S51.707,274.064,51.707,194.955c0-14.38,2.121-28.259,6.067-41.351,22.5,17.482,49.39,30.825,79.805,31.178,37.45.445,54.362-19.113,93.546-23.823,25.796-3.102,61.353.228,106.9,26.651.125,2.429.183,4.881.183,7.344h-.001Z" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: none; stroke: #fff; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <g style="isolation: isolate;">
+    <g style="isolation: isolate;">
+      <text transform="translate(144.79 278.123) scale(1.147 1)" style="fill: #fff; font-family: Arial-BoldMT, Arial; font-size: 79.403px; font-weight: 700; isolation: isolate;"><tspan x="0" y="0">30</tspan></text>
+    </g>
+  </g>
+</svg>

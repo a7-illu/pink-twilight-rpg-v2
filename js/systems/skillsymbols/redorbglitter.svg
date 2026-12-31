@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.896 389.91">
+  <defs>
+    <radialGradient id="Unbenannter_Verlauf" data-name="Unbenannter Verlauf" cx="194.969" cy="197.003" fx="194.969" fy="197.003" r="237.107" gradientTransform="translate(0 391.95) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8787" stop-opacity=".6"/>
+      <stop offset=".339" stop-color="#ff8585" stop-opacity=".592"/>
+      <stop offset=".496" stop-color="#ff8080" stop-opacity=".563"/>
+      <stop offset=".615" stop-color="#ff7878" stop-opacity=".512"/>
+      <stop offset=".715" stop-color="#ff6c6c" stop-opacity=".441"/>
+      <stop offset=".803" stop-color="#ff5c5c" stop-opacity=".348"/>
+      <stop offset=".883" stop-color="#ff4949" stop-opacity=".234"/>
+      <stop offset=".955" stop-color="#ff3232" stop-opacity=".101"/>
+      <stop offset="1" stop-color="#f22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="Unbenannter_Verlauf_2" data-name="Unbenannter Verlauf 2" x1="-30.407" y1="1027.182" x2="256.135" y2="1027.182" gradientTransform="translate(-751.042 610.803) rotate(60) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0f0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff0f0" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="Unbenannter_Verlauf_3" data-name="Unbenannter Verlauf 3" cx="194.958" cy="146.048" fx="194.958" fy="31.058" r="268.408" gradientTransform="translate(0 389.525) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff5e5e"/>
+      <stop offset=".05" stop-color="#f5595e"/>
+      <stop offset=".304" stop-color="#c94460"/>
+      <stop offset=".502" stop-color="#af3661"/>
+      <stop offset=".618" stop-color="#a53262"/>
+    </radialGradient>
+  </defs>
+  <path d="M311.364,4.722H78.574C37.804,4.722,4.754,37.772,4.754,78.543v232.8c0,40.77,33.05,73.83,73.82,73.83h232.79c40.77,0,73.82-33.06,73.82-73.83V78.543c0-40.77-33.05-73.82-73.82-73.82h0ZM266.604,319.002c-68.52,39.55-156.13,16.08-195.68-52.44-39.56-68.51-16.08-156.12,52.43-195.68,68.51-39.55,156.12-16.08,195.68,52.44,39.55,68.51,16.08,156.12-52.43,195.68Z" style="fill: url(#Unbenannter_Verlauf);"/>
+  <rect x="4.73" y="4.73" width="380.436" height="380.45" rx="73.827" ry="73.827" style="fill: none; stroke: #ef7daf; stroke-miterlimit: 10; stroke-width: 9.46px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: url(#Unbenannter_Verlauf_2);"/>
+  <path d="M338.207,194.955c0,79.109-64.136,143.245-143.256,143.245S51.707,274.064,51.707,194.955c0-14.38,2.121-28.259,6.067-41.351,22.5,17.482,49.39,30.825,79.805,31.178,37.45.445,54.362-19.113,93.546-23.823,25.796-3.102,61.353.228,106.9,26.651.125,2.429.183,4.881.183,7.344h-.001Z" style="fill: url(#Unbenannter_Verlauf_3); stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: none; stroke: #fff; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polygon points="135.438 206.997 127.604 168.025 106.435 153.604 127.604 139.183 135.438 100.212 143.271 139.183 164.441 153.604 143.271 168.025 135.438 206.997" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="214.989 141.342 212.237 127.647 204.798 122.58 212.237 117.512 214.989 103.818 217.742 117.512 225.181 122.58 217.742 127.647 214.989 141.342" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="67.638 110.34 63.336 88.933 51.707 81.012 63.336 73.091 67.638 51.684 71.941 73.091 83.569 81.012 71.941 88.933 67.638 110.34" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="316.7 338.226 306.424 289.56 278.651 271.552 306.424 253.544 316.7 204.879 326.977 253.544 354.749 271.552 326.977 289.56 316.7 338.226" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="316.7 145.178 310.632 114.989 294.233 103.818 310.632 92.646 316.7 62.457 322.768 92.646 339.167 103.818 322.768 114.989 316.7 145.178" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="110.885 239.407 108.132 225.712 100.693 220.645 108.132 215.577 110.885 201.882 113.637 215.577 121.076 220.645 113.637 225.712 110.885 239.407" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <polygon points="258.498 245.902 254.196 224.495 242.567 216.574 254.196 208.653 258.498 187.246 262.801 208.653 274.429 216.574 262.801 224.495 258.498 245.902" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+</svg>

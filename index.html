@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Pink Twilight</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+
+  <div class="vignette"></div>
+
+  <div id="ui">
+    <details class="controls-menu group select-none pointer-events-auto flex items-center relative overflow-visible">
+      <summary class="menu-button">
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </summary>
+      <div class="menu-content">
+        <p class="control-tag">[WASD / ⇦⇳⇨] Move</p>
+        <p class="control-tag">[SPACE] Jump</p>
+        <!--<p class="control-tag">[1] Dash · [H] Heal · [2] Arrow · [Y] Stealth · [3] Lightning · [4] Magnet</p>-->
+        <button id="new-game-btn" class="control-tag new-game-button">Brand New Game</button>
+      </div>
+    </details>
+  </div>
+
+  <div id="collect-prompt">COLLECT SPIRIT ORB [R]</div>
+  <div id="craft-prompt">✦ NEW SKILL AVAILABLE — Press [C] to craft ✦</div>
+  <div id="demo-intro">
+  <br/>✦ What's going on? ✦ <br/><br/><span class="opacity-50">You got trapped in a magical forest while gathering medical herbs for your sister's apothecary shop.<br>
+  You know well, that the only way to escape is a spell powered by Red Essence, a powerful magical resource harnessed by the Guardians of the forest by preying on the fear of trespassers.<br>
+  It's the same energy that powers the spell which currently keeps you trapped. <br/>The forest's magic suppresses your own mana, so you can only use the Spirit Essences floating around you for spells.<br/>
+  Collect enough Spirit Essences to craft the Red Orb, a vessel to collect red essence. Then fill it and escape the forest. </span><br/><br/>✦ Click anywhere to begin. ✦<br/><br/>
+  <!--<span class="opacity-50">Warning!<br/>This is a demo, so you start with all skills and some essence.<br/>Press C to toggle on the crafting window and I to toggle on the Essence counter if you need it.<br/>
+    For a new Game in demo mode press Cmd + R. For a new Game in full version, click on the hamburger icon (top left) and select "New Game".<br/><br/></span>-->
+</div>
+<div id="second-intro">
+  <br/>✦ Welcome back! ✦ <br/><br/>
+  <span id="special-second-intro" class="opacity-50">Are you ready to go back into the forest again?<br/>Remember to always be brave!</span><br/><br/>
+  ✦ Click anywhere to enter. ✦<br/><br/>
+</div>
+
+  <div id="ascend-prompt">✦ CONGRATULATIONS!<br/>Your magic will guide you home — Press [E] to cast ✦</div>
+
+  <div id="win-overlay">
+    <div id="win-box">
+      <div class="win-title">✦ SUCCESS ✦</div>
+      <div class="win-sub">You made it out of the forest.<br />You can now bring the medical herbs to your sister.<br /><br />Or if you need more herbs...</div>
+      <button id="win-new-game-btn">Play Again</button>
+    </div>
+  </div>
+
+<div id="confirm-overlay">
+  <div id="confirm-box">
+    <div class="win-title">✦ Brand New Game? ✦</div>
+    <div class="win-sub">All progress will be lost.</div>
+    <button id="confirm-no">Cancel</button>
+    <button id="confirm-yes">Start over</button>
+  </div>
+</div>
+
+  <div id="inventory-ui" class="hidden-ui">
+    <div id="inventory-hint">Toggle me<br>off/on with <br><span class="key">I</span></div>
+  <div id="inventory-content">
+    <div class="text-xs uppercase tracking-widest opacity-60 mb-1">Essence Count</div>
+    <div id="level-display" class="text-xs opacity-70 mb-1">Level 1</div>
+    <div class="text-md font-bold"><span id="essence-count">0 / 10</span></div>
+    <div id="red-essence-row" style="display:none" class="text-md font-bold">
+      <span id="red-essence-count">0 / 20</span>
+    </div>
+    <div id="item-list" class="max-h-40 overflow-y-auto">
+      <p class="text-[10px] opacity-40">No items yet.</p>
+      </div>
+    </div>
+  </div>
+
+ <div id="game-viewport-container" style="position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; overflow: hidden; pointer-events: none;">
+    
+    <div id="lightning-effect-layer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;"></div>
+    
+    <canvas id="gameCanvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: auto; z-index: 2; image-rendering: auto;"></canvas>
+    
+  </div>
+
+  <div id="skill-dock-overlay" style="position: absolute; top: 0; left: 0; pointer-events: none; width: 100%; height: 100%; z-index: 10;"></div>
+  
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

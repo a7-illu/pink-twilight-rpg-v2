@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.945 389.945">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fed9a6;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #ef7daf;
+        stroke-width: 9.46px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #f8ab34;
+        font-family: ArialNarrow-Bold, 'Arial Narrow';
+        font-size: 79.403px;
+        font-weight: 700;
+      }
+
+      .cls-3 {
+        fill: #f8aa33;
+        stroke: #c67214;
+      }
+
+      .cls-5 {
+        fill: url(#Unbenannter_Verlauf_168);
+      }
+    </style>
+    <radialGradient id="Unbenannter_Verlauf_168" data-name="Unbenannter Verlauf 168" cx="195.941" cy="175.455" fx="195.941" fy="175.455" r="171.075" gradientTransform="translate(.747 .39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9f8f8" stop-opacity=".6"/>
+      <stop offset=".144" stop-color="#f9f8f8" stop-opacity=".581"/>
+      <stop offset=".311" stop-color="#f9f8f8" stop-opacity=".524"/>
+      <stop offset=".49" stop-color="#f9f8f8" stop-opacity=".431"/>
+      <stop offset=".676" stop-color="#f9f8f8" stop-opacity=".3"/>
+      <stop offset=".867" stop-color="#f9f8f8" stop-opacity=".134"/>
+      <stop offset="1" stop-color="#f9f8f8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="cls-1" x="4.746" y="4.755" width="380.436" height="380.45" rx="73.827" ry="73.827"/>
+  <text class="cls-4" transform="translate(176.581 347.571) scale(1.147 1)"><tspan x="0" y="0">3</tspan></text>
+  <ellipse class="cls-5" cx="195.965" cy="175.205" rx="170.444" ry="170.451"/>
+  <polygon class="cls-3" points="150.268 254.117 193.117 141.545 144.115 141.545 186.304 4.755 252.71 4.755 191.981 103.327 255.172 103.327 150.268 254.117"/>
+  <rect class="cls-2" x="4.746" y="4.755" width="380.436" height="380.45" rx="73.827" ry="73.827"/>
+</svg>

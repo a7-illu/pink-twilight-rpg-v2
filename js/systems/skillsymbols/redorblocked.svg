@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.896 389.91">
+  <defs>
+    <radialGradient id="Unbenannter_Verlauf" data-name="Unbenannter Verlauf" cx="194.969" cy="197.003" fx="194.969" fy="197.003" r="237.107" gradientTransform="translate(0 391.95) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc" stop-opacity=".6"/>
+      <stop offset=".359" stop-color="#ccc" stop-opacity=".59"/>
+      <stop offset=".524" stop-color="#ccc" stop-opacity=".553"/>
+      <stop offset=".65" stop-color="#ccc" stop-opacity=".49"/>
+      <stop offset=".756" stop-color="#ccc" stop-opacity=".401"/>
+      <stop offset=".849" stop-color="#ccc" stop-opacity=".285"/>
+      <stop offset=".933" stop-color="#ccc" stop-opacity=".145"/>
+      <stop offset="1" stop-color="#ccc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="Unbenannter_Verlauf_2" data-name="Unbenannter Verlauf 2" x1="-30.407" y1="1027.182" x2="256.135" y2="1027.182" gradientTransform="translate(-751.042 610.803) rotate(60) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0f0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff0f0" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="Unbenannter_Verlauf_3" data-name="Unbenannter Verlauf 3" cx="194.958" cy="146.048" fx="194.958" fy="31.058" r="268.408" gradientTransform="translate(0 389.525) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".05" stop-color="#f5f5f5"/>
+      <stop offset=".304" stop-color="#c9c9c9"/>
+      <stop offset=".502" stop-color="#afafaf"/>
+      <stop offset=".618" stop-color="#a5a5a5"/>
+    </radialGradient>
+  </defs>
+  <path d="M311.364,4.722H78.574C37.804,4.722,4.754,37.772,4.754,78.543v232.8c0,40.77,33.05,73.83,73.82,73.83h232.79c40.77,0,73.82-33.06,73.82-73.83V78.543c0-40.77-33.05-73.82-73.82-73.82h0ZM266.604,319.002c-68.52,39.55-156.13,16.08-195.68-52.44-39.56-68.51-16.08-156.12,52.43-195.68,68.51-39.55,156.12-16.08,195.68,52.44,39.55,68.51,16.08,156.12-52.43,195.68Z" style="fill: url(#Unbenannter_Verlauf);"/>
+  <rect x="4.73" y="4.73" width="380.436" height="380.45" rx="73.827" ry="73.827" style="fill: none; stroke: #ef7daf; stroke-miterlimit: 10; stroke-width: 9.46px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: url(#Unbenannter_Verlauf_2);"/>
+  <path d="M338.207,194.955c0,79.109-64.136,143.245-143.256,143.245S51.707,274.064,51.707,194.955c0-14.38,2.121-28.259,6.067-41.351,22.5,17.482,49.39,30.825,79.805,31.178,37.45.445,54.362-19.113,93.546-23.823,25.796-3.102,61.353.228,106.9,26.651.125,2.429.183,4.881.183,7.344h-.001Z" style="fill: url(#Unbenannter_Verlauf_3); stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <circle cx="194.956" cy="194.955" r="143.247" style="fill: none; stroke: #fff; stroke-miterlimit: 10; stroke-width: 2px;"/>
+  <path d="M242.867,163.713h-2.449c.38-2.365.573-4.796.573-7.269,0-25.427-20.613-46.04-46.04-46.04s-46.04,20.613-46.04,46.04c0,2.473.193,4.904.573,7.269h-2.449c-9.616,0-17.488,7.872-17.488,17.494v61.833c0,9.622,7.872,17.488,17.488,17.488h95.832c9.616,0,17.488-7.866,17.488-17.488v-61.833c0-9.622-7.872-17.494-17.488-17.494h0ZM202.069,219.646v18.363c0,3.915-3.203,7.118-7.118,7.118s-7.118-3.203-7.118-7.118v-18.363c-4.838-2.558-8.132-7.637-8.132-13.489,0-8.421,6.829-15.25,15.25-15.25s15.25,6.829,15.25,15.25c0,5.851-3.294,10.931-8.132,13.489ZM223.551,163.713h-57.2c-.591-2.322-.905-4.76-.905-7.269,0-16.294,13.211-29.505,29.505-29.505s29.505,13.211,29.505,29.505c0,2.509-.314,4.947-.905,7.269h0Z" style="fill: #f8aa33; stroke: #fff; stroke-miterlimit: 10; stroke-width: 5px;"/>
+</svg>

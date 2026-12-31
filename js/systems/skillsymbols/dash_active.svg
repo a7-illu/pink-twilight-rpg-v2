@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 389.945 389.945">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fed9a6;
+        stroke: #ef7daf;
+        stroke-width: 9.46px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        fill: #f8ab34;
+        font-family: ArialNarrow-Bold, 'Arial Narrow';
+        font-size: 79.403px;
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        fill: #f8aa33;
+        stroke: #c67214;
+      }
+
+      .cls-4 {
+        fill: url(#Unbenannter_Verlauf_174);
+      }
+
+      .cls-5 {
+        fill: url(#Unbenannter_Verlauf_168);
+      }
+    </style>
+    <radialGradient id="Unbenannter_Verlauf_168" data-name="Unbenannter Verlauf 168" cx="195.941" cy="175.455" fx="195.941" fy="175.455" r="171.075" gradientTransform="translate(.747 .39)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9f8f8" stop-opacity=".6"/>
+      <stop offset=".144" stop-color="#f9f8f8" stop-opacity=".581"/>
+      <stop offset=".311" stop-color="#f9f8f8" stop-opacity=".524"/>
+      <stop offset=".49" stop-color="#f9f8f8" stop-opacity=".431"/>
+      <stop offset=".676" stop-color="#f9f8f8" stop-opacity=".3"/>
+      <stop offset=".867" stop-color="#f9f8f8" stop-opacity=".134"/>
+      <stop offset="1" stop-color="#f9f8f8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="Unbenannter_Verlauf_174" data-name="Unbenannter Verlauf 174" x1="14.961" y1="157.031" x2="334.599" y2="157.031" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9f8f8" stop-opacity="0"/>
+      <stop offset=".029" stop-color="#f9f8f8" stop-opacity=".057"/>
+      <stop offset=".113" stop-color="#f9f8f8" stop-opacity=".201"/>
+      <stop offset=".204" stop-color="#f9f8f8" stop-opacity=".325"/>
+      <stop offset=".304" stop-color="#f9f8f8" stop-opacity=".426"/>
+      <stop offset=".415" stop-color="#f9f8f8" stop-opacity=".504"/>
+      <stop offset=".542" stop-color="#f9f8f8" stop-opacity=".559"/>
+      <stop offset=".703" stop-color="#f9f8f8" stop-opacity=".591"/>
+      <stop offset=".999" stop-color="#f9f8f8" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-1" x="4.746" y="4.755" width="380.436" height="380.45" rx="73.827" ry="73.827"/>
+  <ellipse class="cls-5" cx="195.965" cy="175.205" rx="170.444" ry="170.451"/>
+  <g id="bMZ55I.tif">
+    <path class="cls-4" d="M313.302,230.09c0,2.377-1.271,4.563-2.033,5.42H4.746V78.551h175.687c-.762,6.369-.509,12.928.766,19.584,1.78,8.747,5.171,16.637,9.92,23.292,3.983,5.609,8.819,10.267,14.242,13.88,0,0,.087.095.17.19,10.686,6.94,23.657,9.602,36.716,6.369l1.101-.19c11.108,20.251,19.844,36.222,25.864,48.2,1.863,3.802,4.749,6.654,8.223,10.457,6.02,6.655,12.297,10.172,24.506,17.683,2.799,1.712,8.988,5.8,10.686,9.221.505.952.675,1.902.675,2.853Z"/>
+  </g>
+  <g id="bMZ55I.tif-2" data-name="bMZ55I.tif">
+    <g>
+      <path class="cls-2" d="M311.296,235.522h-51.694c-4.476,0-8.989-1.667-12.07-5.308-7.177-8.481-10.464-23.41-24.589-35.287-4.749-3.993-11.191-7.985-19.927-11.314-8.309-3.137-20.941-3.042-29.085-9.507-10.342-8.365-3.304-28.521,13.058-48.104-6.359-8.176-10.852-18.063-12.545-29.09l-57.748,9.031-4.914-3.043-34.004-24.337h102.686c-.766,6.37-.509,12.929.762,19.584,1.78,8.747,5.171,16.637,9.92,23.292,3.983,5.609,8.819,10.267,14.247,13.88,0,0,.083.095.17.19,10.682,6.94,23.657,9.602,36.716,6.37l1.101-.19c11.104,20.248,19.84,36.22,25.86,48.199,1.867,3.803,4.749,6.655,8.227,10.457,6.02,6.655,12.292,10.173,24.502,17.684,2.799,1.711,8.988,5.798,10.686,9.221,1.698,3.422-.257,7.035-1.358,8.271Z"/>
+      <polygon class="cls-2" points="176.099 113.297 160.609 117.859 148.496 121.542 124.517 109.917 170.976 102.436 176.099 113.297"/>
+      <path class="cls-2" d="M182.504,123.655c-3.681,1.425-8.228,4.965-12.741,5.361-4.751-.377-9.268-2.487-13.965-4.231l8.021-2.669,14.696-4.417,3.989,5.956Z"/>
+    </g>
+  </g>
+  <text class="cls-3" transform="translate(176.578 347.571) scale(1.147 1)"><tspan x="0" y="0">1</tspan></text>
+</svg>
