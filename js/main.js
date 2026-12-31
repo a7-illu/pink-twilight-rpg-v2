@@ -17,7 +17,7 @@ import './game/crafting.js';
 
 export { saveGame };
 
-const SAVE_KEY = 'pinkTwilight_save';
+const SAVE_KEY = 'pinkTwilight_v2_save';
 
 const hadSave = localStorage.getItem(SAVE_KEY) !== null;   // checked before anything saves
 let showHint = false;
@@ -118,7 +118,7 @@ if (TEST.enabled) {
 function launchGame() {
 
 //SECOND CHANCE TEST
-gameState.secondChance = true; gameState.monstersActive = true;
+//gameState.secondChance = true; gameState.monstersActive = true;
 
   document.getElementById('inventory-ui').classList.remove('hidden-ui');   // show essence count
   if (showHint) showToggleHint();
